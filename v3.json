@@ -335,13 +335,6 @@
       "ext": "./mov/js/哔哩影视[官].js"
     },
     {
-      "key": "lltv_采集之王",
-      "name": "66⚡️CJ",
-      "type": 3,
-      "api": "./js/drpy2.min.js",
-      "ext": "./mov/js/采集之王.js?type=url&params=./mov/json/采集静态.json$1$1"
-    },
-    {
       "key": "lltv_农民影视",
       "name": "66⚡️NM",
       "type": 3,
